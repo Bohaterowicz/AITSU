@@ -1,0 +1,7 @@
+aitsu_env/
+.vscode/
+__pycache__/
+
+.env
+
+*.log
